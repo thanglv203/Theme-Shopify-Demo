@@ -1,0 +1,42 @@
+:root {
+    --gap-size: 1.6rem;
+}
+
+.announcement-bar{
+    background-color: black;
+    color: white;
+    text-align: center;
+    max-height: 100%;
+    padding: .4rem;
+    margin: -.4rem;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.announcement-bar-body {
+    font-size: calc(var(--font-body-scale) * 1.2rem);
+}
+
+.header-main > * {
+    padding: 20px;
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+.header-main {
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--gap-size);
+    background: transparent;
+}
+
+.header-elements-group {
+    display: flex;
+    align-items: center;
+    gap: var(--gap-size);
+    height: auto;
+    min-height: 5.4rem;
+    padding: .8rem 0;
+}
