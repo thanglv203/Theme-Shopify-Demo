@@ -1,10 +1,12 @@
 :root {
     --gap-size: 1.6rem;
+    --font-body-scale: 1.0;
+    --color-fore-ground: rgb(255,255,255);
 }
 
 .announcement-bar{
     background-color: black;
-    color: white;
+    color: var(--color-fore-ground);
     text-align: center;
     max-height: 100%;
     padding: .4rem;
@@ -39,4 +41,61 @@
     height: auto;
     min-height: 5.4rem;
     padding: .8rem 0;
+}
+
+.header-group-menu-list-items {
+    display: flex;
+    justify-content: flex-start;
+    gap: var(--gap-size);
+    list-style: none;
+    text-decoration: none;
+    .header-group-menu-item a {
+        text-decoration: none;
+        color: inherit;
+    }
+}
+
+.header-menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.header-elements-logo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--gap-size);
+    height: auto;
+    .header-logo {
+        display: inline-flex;
+        align-items: center;
+        .header-logo-img {
+            position: relative;
+            display: inline-flex;
+            text-decoration: none;
+            color: inherit;
+        }
+    }
+        
+}
+
+.header-icon {
+    position: relative;
+    gap: .8rem;
+}
+
+.header-icon-light {
+    display: flex;
+    align-items: center;
+    .header-icon-light-button {
+        display: inline-flex;
+        align-items: center;
+        padding: .4rem .8rem;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        color: var(--color-fore-ground);
+    }
 }

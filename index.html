@@ -1,63 +1,159 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <title>Lounge</title>
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet", integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX">
+      <title>Lounge</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet", integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX">
 
-        <link rel="stylesheet" href="/assets/css/header.css"> 
-    </head>
+      <link rel="stylesheet" href="/assets/css/header.css"> 
+  </head>
 
-    <body>
-        <!-- BEGIN sections: header -->
-        <header>
-            <div class="announcement-bar announcement-bar-body">
-                <span>Free Shipping - On orders over $550</span>
-            </div>
-            <div class="shopify-section-header">
-                <div class="header container">
-                    <div class="header-main">
-                        <div class="header-elements-group">
-                            <button type="button" class="header-elements-menu-button">
-                                <span class="header-elements-menu-button-label">Shop</span>
+  <body>
+    <!-- BEGIN sections: header -->
+    <header>
+      <div class="announcement-bar announcement-bar-body">
+          <span>Free Shipping - On orders over $550</span>
+      </div>
+      <div class="shopify-section-header">
+          <div class="header container">
+              <div class="header-main">
+                  <div class="header-elements-group">
+                      <button type="button" class="header-menu-button">
+                        <span class="header-menu-button-icon">
+                          <svg class="icon icon-shop" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 5H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M3 12H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M3 19H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                          </svg>
+                        </span>
+                        <span class="header-menu-button-label">Shop</span>
+                      </button>
+                      <nav class="header-group-menu">
+                          <ul class="header-group-menu-list-items">
+                              <li class="header-group-menu-item">
+                                  <a href="#">Company</a>
+                              </li>
+                              <li class="header-group-menu-item">
+                                  <a href="#">Features</a>
+                              </li>
+                          </ul>
+                      </nav>
+                  </div>
+                  <div class="header-elements-group header-elements-logo">
+                      <h1 class="header-logo">
+                          <a href="/" class="header-logo-img">
+                            <img src="/assets/img/logo.svg">
+                          </a>
+                      </h1>
+                  </div>
+                  <div class="header-elements-group header-icon">
+                        <div class="header-icon-light">
+                            <button class="header-icon-light-button">
+                                <span class="header-icon-light-button-on" role="button">Lights - On</span>
                             </button>
-                            <nav class="header-elements-group-menu">
-                                <ul class="header-elements-group-menu-list-items">
-                                    <li class="header-elements-group-menu-item">
-                                        <a href="#">Company</a>
-                                    </li>
-                                    <li class="header-elements-group-menu-item">
-                                        <a href="#">Features</a>
-                                    </li>
-                                </ul>
-                            </nav>
                         </div>
-                        <div class="header-elements-logo">LOUNGE</div>
-                        <div class="header-elements-button">Icons</div>
-                    </div>
-                </div>
+                        <a href="/" class="header-icon-contact" role="button">Contacts</a>
+                        <a href="/" class="header-button-search" role="button">
+                          <svg class="icon icon-search" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M 16.0957 9.92285 C 16.0956 6.51366 13.3321 3.75 9.92285 3.75 C 6.51373 3.75012 3.75012 6.51373 3.75 9.92285 C 3.75 13.3321 6.51366 16.0956 9.92285 16.0957 C 13.3321 16.0957 16.0957 13.3321 16.0957 9.92285 Z M 17.5957 9.92285 C 17.5957 11.7952 16.9238 13.5098 15.8096 14.8418 L 22.0605 20.9912 L 21.0088 22.0605 L 14.7402 15.8926 C 13.4231 16.9568 11.7481 17.5957 9.92285 17.5957 C 5.68523 17.5956 2.25 14.1605 2.25 9.92285 C 2.25012 5.68531 5.68531 2.25012 9.92285 2.25 C 14.1605 2.25 17.5956 5.68523 17.5957 9.92285 Z" fill="currentColor"/>
+                          </svg>
+                        </a>
+                        <div class="header-icon-account">
+                          <a href="/" class="header-button-account" role="button">
+                            <svg class="icon icon-account" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M11.9971 14.9018C14.4744 14.9019 16.2922 15.6028 17.6768 16.6508C19.0451 17.6865 19.9428 19.0263 20.6387 20.2148L21.0244 20.8738L19.7373 21.6639L19.3516 21.0048C18.6864 19.8687 17.912 18.7388 16.7852 17.8858C15.6744 17.0451 14.1736 16.4379 11.9971 16.4378C9.82036 16.4378 8.31879 17.0451 7.20801 17.8858C6.08119 18.7388 5.3068 19.8687 4.6416 21.0048L4.25586 21.6639L2.96875 20.8738L3.35449 20.2148C4.05034 19.0263 4.94811 17.6866 6.31641 16.6508C7.70108 15.6028 9.51956 14.9018 11.9971 14.9018ZM14.9434 6.57376C14.9434 4.9072 13.6245 3.55598 11.9971 3.55575C10.3694 3.55575 9.0498 4.90705 9.0498 6.57376C9.04984 7.99543 9.42663 9.00836 9.95605 9.65178C10.4786 10.2869 11.1911 10.6158 11.9971 10.6158C12.8028 10.6157 13.5146 10.2867 14.0371 9.65178C14.5665 9.00836 14.9433 7.99543 14.9434 6.57376ZM16.4434 6.57376C16.4433 8.2668 15.9932 9.65906 15.1846 10.6418C14.3692 11.6327 13.2327 12.1517 11.9971 12.1518C10.7612 12.1518 9.62408 11.6328 8.80859 10.6418C7.99998 9.65906 7.54984 8.2668 7.5498 6.57376C7.5498 4.05874 9.54101 2.01974 11.9971 2.01974C14.4529 2.01997 16.4434 4.05888 16.4434 6.57376 Z" fill="currentColor"></path>
+                            </svg>
+                          </a>
+                        </div>
+                        <div class="header-cart">
+                          <a href="/" class="header-button-cart" role="button">
+                            <svg class="icon icon-cart" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M12.0001 2.25C12.9971 2.25 13.8978 2.24892 14.6573 2.33984C15.422 2.43144 16.1392 2.62562 16.7286 3.08398C17.3307 3.5523 17.7086 4.22381 17.9356 5.08984C18.1161 5.77847 18.2079 6.6214 18.2374 7.64356H20.2061C21.8738 7.6438 23.1572 9.11641 22.9298 10.7686L21.7442 19.375C21.5568 20.7358 20.3942 21.7498 19.0206 21.75H4.97955C3.60592 21.7498 2.44336 20.7358 2.25592 19.375L1.07037 10.7686C0.842914 9.11641 2.12631 7.6438 3.79401 7.64356H5.76178C5.79127 6.6214 5.88306 5.77847 6.06354 5.08984C6.29053 4.22384 6.66845 3.55231 7.27057 3.08398C7.86006 2.62553 8.5779 2.43142 9.34284 2.33984C10.1024 2.24895 11.003 2.25 12.0001 2.25ZM3.79401 9.14356C3.03605 9.1438 2.45229 9.81352 2.55573 10.5645L3.74127 19.1709C3.82659 19.7892 4.35535 20.2498 4.97955 20.25H19.0206C19.6448 20.2498 20.1735 19.7892 20.2589 19.1709L21.4444 10.5645C21.5478 9.81352 20.9641 9.1438 20.2061 9.14356H18.2501V9.15527H16.7501V9.14356H7.25006V9.15527H5.75006V9.14356H3.79401ZM12.0001 3.75C10.9722 3.75 10.1719 3.75113 9.52057 3.8291C8.8748 3.90643 8.47068 4.05049 8.19147 4.26758C7.92494 4.47486 7.68613 4.81665 7.51471 5.4707C7.37531 6.00274 7.29082 6.70677 7.26178 7.64356H16.7374C16.7083 6.70675 16.6238 6.00275 16.4844 5.4707C16.313 4.81665 16.0742 4.47486 15.8077 4.26758C15.5284 4.05051 15.1244 3.90642 14.4786 3.8291C13.8273 3.75114 13.0277 3.75 12.0001 3.75 Z" fill="currentColor"></path>
+                            </svg>
+                          </a>
+                          <!-- <div class="cart-count-bubble">
+                            <span aria-hidden="true">0</span>
+                            <span class="vissually-hidden">0 items</span>
+                          </div> -->
+                        </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+    </header>
+    <!-- END sections: header -->
+
+    <!-- BEGIN sections: main -->
+    <main id="maincontent">
+      <link rel="stylesheet" href="assets/css/hero.css">
+      <section id="section-template" class="slideshow-section">
+        <div class="slideshow-container">
+          <div class="slideshow-wraper">
+            <img src="assets/img/hero/hero-01.webp">
+            <div class="slideshow-wraper-page">
+              <div class="subheading-block">
+                <span class="subheading-content">Living Room</span>
+              </div>
+              <h1 class="heading-block">Rooms Worth Staying</h1>
+              <div class="block-description">
+                <p>Sofas, lighting, and rugs that work as one setting</p>
+              </div>
+              <div class="block-button">
+                <a href="/" class="button button-primary">
+                  <span class="button-content">
+                  <svg aria-hidden="true" class="icon icon-button" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10.5 18.0605L9.43945 17L14.4395 12L9.43945 7L10.5 5.93945L16.5605 12L10.5 18.0605Z" fill="currentColor"></path>
+                  </svg>
+                </span>
+                <span class="button-label-wraper">
+                  <span class="button-label">Shop Now</span>
+                </span>
+                <span class="button-arrow">
+                  <svg aria-hidden="true" class="icon icon-button" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10.5 18.0605L9.43945 17L14.4395 12L9.43945 7L10.5 5.93945L16.5605 12L10.5 18.0605Z" fill="currentColor"></path>
+                  </svg>
+                </span>
+                </a>              
+              </div>
             </div>
-        </header>
-        <!-- END sections: header -->
+          </div>
+          <div class="slideshow-navigation">
+            <div class="slideshow-navigation-container">
+              <button class="slider-nav-button-prev">
+                <span class="slider-nav-button-icon">
+                  <svg class="icon icon-slider-prev" width="22" height="22" viewBox="0 1 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M13.5 18.0605L14.5605 17L9.56055 12L14.5605 7L13.5 5.93945L7.43945 12L13.5 18.0605Z" fill="currentColor"></path>
+                  </svg>
+                </span>
+              </button>
+              <button class="slider-nav-button-next">
+                <span class="slider-nav-button-icon">
+                  <svg class="icon icon-slider-next" width="22" height="22" viewBox="0 1 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M13.5 18.0605L14.5605 17L9.56055 12L14.5605 7L13.5 5.93945L7.43945 12L13.5 18.0605Z" fill="currentColor"></path>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+          <div class="slideshow-controls"></div>      
+        </div>
+      </section>
 
-        <!-- BEGIN sections: main -->
-        <main>
+    </main>
+      <!-- END sections: main -->
 
-        </main>
-        <!-- END sections: main -->
+      <!-- BEGIN sections: footer -->
+    <footer>
 
-        <!-- BEGIN sections: footer -->
-        <footer>
+    </footer>
+    <!-- END sections: footer -->
 
-        </footer>
-        <!-- END sections: footer -->
+    <!-- BEGIN sections: script -->
+    <script>
 
-        <!-- BEGIN sections: script -->
-        <script>
-
-        </script>
-        <!-- END sections: script -->
-    </body>
+    </script>
+    <!-- END sections: script -->
+  </body>
 </html>
