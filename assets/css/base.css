@@ -6,6 +6,7 @@
     --gap-media-size: 24px;
     --font-price: "Geist Mono", monospace;
     --font-price-size: 13px;
+    --font-countdown-size: 108px;
     --font-subheading-style: normal;
     --font-subheading-size: 14px;
     --font-heading-weight: 300;
@@ -20,7 +21,11 @@
     --border-color: rgba(255, 255, 255, .2);
     --color-background-heading: rgba(255, 255, 255, .1);
     --vendor-font-weight: 600;
+    --font-countdown-label-weight: 500;
     --vendor-font-size: 12px;
     --vendor-margin-bottom: 6px;
-
+    --padding-top-size-countdown: 132px;
+    --padding-left-size: 60px;
+    --color-boder: 231, 231 231;
+    --color-background: 247, 247, 247;
 }
