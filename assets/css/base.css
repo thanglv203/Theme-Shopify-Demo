@@ -1,0 +1,26 @@
+:root {
+    --gap-size: 1rem;
+    --font-body-scale: 1.0;
+    --color-fore-ground: rgb(255,255,255);
+    --font-size-family: 16px;
+    --gap-media-size: 24px;
+    --font-price: "Geist Mono", monospace;
+    --font-price-size: 13px;
+    --font-subheading-style: normal;
+    --font-subheading-size: 14px;
+    --font-heading-weight: 300;
+    --font-price-weight: 400;
+    --font-heading-size: 56px;
+    --color-body: rgb(31, 31, 31);
+    --font-size-body: 16px;
+    --font-size-content: 14px;
+    --font-heading-family: "Host Grotesk", sans-serif;
+    --font-heading-style: normal;
+    --color-foreground: rgba(255, 255, 255);
+    --border-color: rgba(255, 255, 255, .2);
+    --color-background-heading: rgba(255, 255, 255, .1);
+    --vendor-font-weight: 600;
+    --vendor-font-size: 12px;
+    --vendor-margin-bottom: 6px;
+
+}
