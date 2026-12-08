@@ -1100,7 +1100,7 @@ header {
                                 align-items: center;
                                 text-align: center;
                                 margin: 12px 0 0;
-                                .trending-products-name {
+                                .product-card-group {
                                     font-family: var(--font-heading-family);
                                     font-size: var(--font-subheading-size);
                                     font-style: var(--font-heading-style);
@@ -1134,6 +1134,31 @@ header {
             width: 100%;
             height: auto;
         }
+
+        .product-hotspots-controls {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;    
+        .slider-nav-button {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 52px;
+            height: 52px;
+            padding: 8px;
+            border-radius: 4px;
+            border: .05rem solid var(--color-border);
+            .slider-nav-button-wraper {
+                position: relative;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                overflow: hidden;
+            }
+        }
+    }
     }
 }
 
