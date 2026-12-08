@@ -28,4 +28,7 @@
     --padding-left-size: 60px;
     --color-boder: 231, 231 231;
     --color-background: 247, 247, 247;
+    --color-foreground-secondary: 108 108 108;
+    --gradient-background: #f7f7f7;
+    --background-color: 0, 0, 0;
 }
